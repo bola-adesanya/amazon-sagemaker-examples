@@ -1,6 +1,6 @@
-transformers==4.38.0
+transformers==5.25.0
 datasets
-accelerate>=0.21
+accelerate>=1.16.0
 bitsandbytes
 peft
 deepspeed==0.14.0
